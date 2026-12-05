@@ -1,0 +1,4 @@
+server:
+  port: 8082
+delivery-service:
+  url: http://localhost:8080
